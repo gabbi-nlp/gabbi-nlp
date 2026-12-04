@@ -1,4 +1,4 @@
-# Hi, I’m Gabrielle Taylor
+# Hi, I’m Gabbi Taylor
 
 I’m an AI scientist with a PhD in Computer Science. My work focuses on natural language processing and building practical tools for people who aren’t engineers.
 
